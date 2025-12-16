@@ -1,0 +1,190 @@
+/* ------------------------------------------- */
+/* Tipografía y Base */
+/* ------------------------------------------- */
+body {
+    /* Usamos Poppins, una fuente moderna y limpia */
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff; /* Aseguramos fondo blanco puro */
+    color: #343a40;
+}
+
+/* ------------------------------------------- */
+/* Configuración de la Barra Lateral (Sidebar) */
+/* ------------------------------------------- */
+
+.sidebar-dark {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 300px;
+    background-color: #121212 !important; /* Negro profundo */
+    color: #f8f9fa;
+    z-index: 1000;
+    overflow-y: auto;
+    box-shadow: 2px 0 15px rgba(0, 0, 0, 0.2);
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    
+    /* Espaciado generoso (Minimalismo) */
+    padding-top: 50px; 
+    padding-bottom: 30px; 
+    padding-left: 30px; 
+    padding-right: 30px;
+}
+
+/* Foto de Perfil - Centrado y con más espacio */
+.perfil-foto {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px; /* Espacio debajo de la foto */
+    /* Borde estético */
+    box-shadow: 0 0 0 5px #343a40, 0 0 0 8px #ffffff;
+    transition: transform 0.3s;
+}
+
+.perfil-foto:hover {
+    transform: scale(1.05);
+}
+
+/* Títulos y Resumen */
+.sidebar-dark h1 {
+    margin-top: 15px !important; 
+    margin-bottom: 5px !important;
+    text-align: center;
+}
+
+.sidebar-dark p.text-primary {
+    margin-bottom: 25px !important;
+    text-align: center;
+}
+
+/* Navegación - Estilo de CUADRO BLANCO VERTICAL Y SEPARADO */
+.sidebar-dark .nav {
+    width: 100%; 
+    margin-top: 30px; 
+    margin-bottom: 30px;
+    padding: 0;
+}
+
+.sidebar-dark .nav-link {
+    /* Estilo base (cuadro blanco) */
+    border-radius: 0; 
+    background-color: #ffffff; 
+    color: #121212 !important; 
+    border: 1px solid #343a40; 
+    
+    /* Disposición y Espaciado Vertical */
+    display: block; 
+    padding: 15px 20px; 
+    margin-bottom: 15px; /* CLAVE: Espacio entre los botones verticales */
+    text-align: center;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    transition: all 0.2s ease-in-out;
+}
+
+/* ESTILO DE HOVER (Ratón encima) y ACTIVO - Color de acento Azul */
+.sidebar-dark .nav-link:hover,
+.sidebar-dark .nav-link.active {
+    background-color: #007bff !important; /* Azul de acento */
+    color: #ffffff !important; 
+    border-color: #007bff; 
+    box-shadow: 0 6px 15px rgba(0, 123, 255, 0.4);
+    transform: translateY(-2px); 
+}
+
+/* Contacto Adicional */
+.contacto-adicional {
+    font-weight: 300;
+    text-align: left !important;
+    padding-top: 30px; 
+}
+
+.contacto-adicional hr {
+    margin-top: 15px; 
+    margin-bottom: 15px; 
+}
+
+
+/* ------------------------------------------- */
+/* Configuración del Contenido Principal */
+/* ------------------------------------------- */
+
+.main-content {
+    margin-left: 300px; 
+    /* Padding externo generoso para más aire */
+    padding: 80px 100px !important; 
+    background-color: #ffffff; 
+}
+
+.seccion {
+    /* Padding interno generoso */
+    padding: 50px; 
+    border-radius: 10px;
+    /* Sombra suave */
+    box-shadow: 0 0.5rem 2rem rgba(0, 0, 0, 0.05); 
+    margin-bottom: 60px; /* Margen entre secciones */
+}
+
+.seccion h2 {
+    font-weight: 700; 
+    border-bottom: 3px solid #f0f0f0; 
+    padding-bottom: 18px; 
+    margin-bottom: 40px !important; 
+    color: #212529 !important;
+}
+
+/* Ajuste de espacio dentro de las tarjetas */
+.card-body {
+    padding: 25px;
+}
+.card-title {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+
+/* ------------------------------------------- */
+/* Media Query (Diseño Móvil) */
+/* ------------------------------------------- */
+
+@media (max-width: 991.98px) {
+    .main-content {
+        margin-left: 0;
+        padding: 30px !important; 
+    }
+    
+    .seccion {
+        margin-bottom: 40px;
+        padding: 30px;
+    }
+    
+    .sidebar-dark {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+    
+    .sidebar-dark .nav {
+        /* En móvil, los botones vuelven a ser horizontales para ahorrar espacio */
+        flex-direction: row !important;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .sidebar-dark .nav-link {
+        /* Los hacemos más compactos en móvil */
+        margin: 5px;
+        width: auto;
+        padding: 10px 15px;
+    }
+}
